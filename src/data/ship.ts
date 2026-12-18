@@ -979,10 +979,10 @@ const SHIP_DATAS: ShipDatas = {
 
 ,902:{name:"狭霧改二",type:ST.DD,seek:11,seek2:46,na:NA.Japan,sg:SG.FastB2,base:480}
 
-,750:{name:"由良改二偵",type:ST.CL,seek:0,seek2:0,na:NA.Japan,sg:SG.FastB2,base:23}
-,751:{name:"川内改二偵",type:ST.CL,seek:0,seek2:66,na:NA.Japan,sg:SG.FastB2,base:54}
-,752:{name:"高波改二偵",type:ST.DD,seek:0,seek2:69,na:NA.Japan,sg:SG.FastB2,base:424}
-,753:{name:"青葉改偵",type:ST.CA,seek:0,seek2:0,na:NA.Japan,sg:SG.FastB2,base:61}
+,750:{name:"由良改二偵",type:ST.CL,seek:22,seek2:72,na:NA.Japan,sg:SG.FastB2,base:23}
+,751:{name:"川内改二偵",type:ST.CL,seek:24,seek2:66,na:NA.Japan,sg:SG.FastB2,base:54}
+,752:{name:"高波改二偵",type:ST.DD,seek:20,seek2:69,na:NA.Japan,sg:SG.FastB2,base:424}
+,753:{name:"青葉改偵",type:ST.CA,seek:30,seek2:73,na:NA.Japan,sg:SG.FastB2,base:61}
 }; // @expansion
 //,_:{name:'',type:ST.,seek:0,seek2:0,na:NA.,sg:SG.}
 export default SHIP_DATAS;
