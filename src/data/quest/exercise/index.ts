@@ -14,7 +14,7 @@ export type YearlyExerciseQuestId =
     | 'Cy16'
 
 export type LimitedExerciseQuestId =
-    '2409C1' | '2605Cd1'
+    never
 
 export type ExerciseQuestData = {
     readonly name: string,

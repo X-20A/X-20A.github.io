@@ -30,7 +30,7 @@ export async function get_ACSim_master_data(): Promise<MasterData> {
 export async function get_zekamashi_article_title(
     id: string,
 ): Promise<string> {
-    return await fetch_json<string>(`/zekamashi/?id=${encodeURIComponent(id)}`);
+    return await fetch_json<string>(`/zekamashi?id=${encodeURIComponent(id)}`);
 }
 
 /**
