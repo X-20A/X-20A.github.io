@@ -37,26 +37,36 @@ describe('任務データ', () => {
         'quest-test: ぜかましリンク',
         { timeout: 50000 },
         async () => {
-            for (const quest_data of all_quest_datas) {
-                const {
-                    zekamashi_id,
-                    name,
-                } = quest_data;
-                // 表記ゆれ弾き
-                if (name === '海上輸送路の安全確保に努めよ！') continue;
+            type ResponseData = {
+                h1_texts: string,
+            }
 
-                type ResponseData = {
-                    h1_texts: string,
-                }
+            // 表記ゆれ弾き
+            const targets = all_quest_datas.filter(
+                quest_data => quest_data.name !== '海上輸送路の安全確保に努めよ！',
+            );
 
-                const response_data =
-                    await get_zekamashi_article_title(zekamashi_id) as unknown as ResponseData;
+            // 同時に問い合わせる件数
+            const CONCURRENCY = 4;
 
-                const response_title = response_data.h1_texts;
-                // console.log('response_title: ', response_title);
-                if (
-                    !response_title.includes(name)
-                ) throw new Error(`${name} のぜかましIDに不備があります`);
+            for (let i = 0; i < targets.length; i += CONCURRENCY) {
+                const chunk = targets.slice(i, i + CONCURRENCY);
+
+                await Promise.all(chunk.map(async quest_data => {
+                    const {
+                        zekamashi_id,
+                        name,
+                    } = quest_data;
+
+                    const response_data =
+                        await get_zekamashi_article_title(zekamashi_id) as unknown as ResponseData;
+
+                    const response_title = response_data.h1_texts;
+                    // console.log('response_title: ', response_title);
+                    if (
+                        !response_title.includes(name)
+                    ) throw new Error(`${name} のぜかましIDに不備があります`);
+                }));
 
                 await delay(200);
             }
