@@ -983,6 +983,12 @@ const SHIP_DATAS: ShipDatas = {
 ,751:{name:"川内改二偵",type:ST.CL,seek:24,seek2:66,na:NA.Japan,sg:SG.FastB2,base:54}
 ,752:{name:"高波改二偵",type:ST.DD,seek:20,seek2:69,na:NA.Japan,sg:SG.FastB2,base:424}
 ,753:{name:"青葉改偵",type:ST.CA,seek:30,seek2:73,na:NA.Japan,sg:SG.FastB2,base:61}
+
+,754:{name:"伊58改哨",type:ST.SSV,seek:17,seek2:43,na:NA.Japan,sg:SG.SlowC,base:127}
+,755:{name:"嵐改襲",type:ST.DD,seek:10,seek2:42,na:NA.Japan,sg:SG.FastB2,base:454}
+,756:{name:"萩風改偵",type:ST.DD,seek:16,seek2:60,na:NA.Japan,sg:SG.FastB2,base:455}
+,757:{name:"五月雨改補",type:ST.DD,seek:8,seek2:41,na:NA.Japan,sg:SG.FastB2,base:46}
+,980:{name:"時津風改二",type:ST.DD,seek:9,seek2:41,na:NA.Japan,sg:SG.FastB2,base:186}
 }; // @expansion
 //,_:{name:'',type:ST.,seek:0,seek2:0,na:NA.,sg:SG.}
 export default SHIP_DATAS;
